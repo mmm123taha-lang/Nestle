@@ -238,7 +238,7 @@ th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacin
 td { padding: 10px; border-bottom: 1px solid var(--line); vertical-align: middle; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .ctable input, .ctable select { margin: 0; padding: 8px 10px; font-size: 14px; min-width: 90px; }
-.ctable input[type=text] { min-width: 170px; }
+.ctable input[type=text] { min-width: 250px; }
 .ctable select { min-width: 140px; }
 .icon-btn { border: 0; background: transparent; color: var(--muted); cursor: pointer; padding: 6px; border-radius: 8px; display: grid; place-items: center; }
 .icon-btn:hover { background: var(--red-bg); color: var(--red); }
